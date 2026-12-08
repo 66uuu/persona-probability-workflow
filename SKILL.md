@@ -1,7 +1,7 @@
 # SKILL：人物行为概率预测 v2.3.3
 
 > 输入微信/抖音聊天记录与关系背景，输出可解释、可校准、可复用的行为概率模型与数字人三维模型。
-> **本目录是技能包，只存方法、模板、脚本；任何成品写到 `D:\UserFiles\Desktop\人物概率预测成品\`；聊天原文归档到知识库 `10-Sources\聊天记录\`。**
+> **本目录是技能包，只存方法、模板、脚本；任何成品写到 `<成品根目录>\`；聊天原文归档到知识库 `10-Sources\聊天记录\`。**
 
 ## 一、何时使用
 
@@ -95,8 +95,8 @@ L5 交付层：七标签叙事站（结论先行，含人物对话/数字人）+
 ```powershell
 # 双通道导入（微信 + 抖音）
 python .\tools\import_chat.py all `
-  --wechat "D:\UserFiles\Desktop\微信聊天提取工作流\output\text" --conv-wx 对象 `
-  --douyin "D:\UserFiles\Desktop\Codex知识库\.private\抖音聊天\20261207-全量备份" --conv-dy 对象 `
+  --wechat "<桌面目录>\微信聊天提取工作流\output\text" --conv-wx 对象 `
+  --douyin "<知识库根目录>\.private\抖音聊天\20261207-全量备份" --conv-dy 对象 `
   -o .\_unified
 
 # 归档到知识库聊天专区
@@ -110,7 +110,7 @@ python .\tools\cross_platform_twin.py build `
   --wechat "D:\...\微信\对象\20261207\messages.jsonl" `
   --douyin "D:\...\抖音\会话\20261207\messages.jsonl" `
   --target 对象 --dy-target "抖音对象昵称" --dy-self "抖音我的昵称" --minor `
-  -o "D:\UserFiles\Desktop\人物概率预测成品\<任务目录>"
+  -o "<成品根目录>\<任务目录>"
 
 # 概率模型与认知引擎
 python .\tools\prob_model.py selftest
@@ -120,7 +120,7 @@ python .\tools\persona_engine.py predict -i .\examples\persona_engine_input.json
 # 验收
 python .\tools\gate_check.py --data .\_unified\chat_unified.jsonl
 python .\tools\gate_check.py --twin .\twin\digital_twin_对象.json
-python .\tools\gate_check.py --product "D:\UserFiles\Desktop\人物概率预测成品\<任务目录>"
+python .\tools\gate_check.py --product "<成品根目录>\<任务目录>"
 python .\tools\gate_check.py --doc .\10_数字人建模与预测规范.md
 ```
 

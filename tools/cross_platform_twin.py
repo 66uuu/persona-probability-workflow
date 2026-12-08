@@ -919,12 +919,12 @@ def write_outputs(combined, wechat_twin, douyin_twin, identity, out_dir):
 ## 复跑
 
 ```powershell
-cd D:\\UserFiles\\Desktop\\人物概率预测工作流_v2
+cd <桌面目录>\\人物概率预测工作流_v2
 python .\\tools\\cross_platform_twin.py build `
-  --wechat "D:\\UserFiles\\Desktop\\Codex知识库\\10-Sources\\聊天记录\\微信\\晨晨\\20261207\\messages.jsonl" `
-  --douyin "D:\\UserFiles\\Desktop\\Codex知识库\\10-Sources\\聊天记录\\抖音\\晨曦仙子\\20261207\\messages.jsonl" `
+  --wechat "<桌面目录>\\Codex知识库\\10-Sources\\聊天记录\\微信\\晨晨\\20261207\\messages.jsonl" `
+  --douyin "<桌面目录>\\Codex知识库\\10-Sources\\聊天记录\\抖音\\晨曦仙子\\20261207\\messages.jsonl" `
   --target 晨晨 --dy-target ".." --dy-self 南秋 --wx-conv 晨晨 --dy-conv 晨曦仙子 --exclude 小火人 --minor `
-  -o "D:\\UserFiles\\Desktop\\人物概率预测成品\\20261207_晨晨_双通道数学概率模型"
+  -o "<桌面目录>\\人物概率预测成品\\20261207_晨晨_双通道数学概率模型"
 ```
 
 ## 验收

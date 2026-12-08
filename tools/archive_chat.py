@@ -29,7 +29,7 @@ import tempfile
 from datetime import datetime, timedelta, timezone
 
 CST = timezone(timedelta(hours=8))
-DEFAULT_DEST = r"D:\UserFiles\Desktop\Codex知识库\10-Sources\聊天记录"
+DEFAULT_DEST = r"<知识库根目录>\10-Sources\聊天记录"
 PLATFORM_CN = {"wechat": "微信", "douyin": "抖音"}
 
 MASK_RULES = [
@@ -218,7 +218,7 @@ def ensure_readme(dest):
 ## 重建索引
 
 ```powershell
-python "D:\\UserFiles\\Desktop\\人物概率预测工作流_v2\\tools\\archive_chat.py" -i .\\unified\\chat_unified.jsonl --tag YYYYMMDD
+python "<桌面目录>\\人物概率预测工作流_v2\\tools\\archive_chat.py" -i .\\unified\\chat_unified.jsonl --tag YYYYMMDD
 ```
 """
     with open(readme, "w", encoding="utf-8") as f:

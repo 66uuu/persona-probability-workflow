@@ -11,10 +11,10 @@ echo.
 echo  正在打开三个上游工作流、成品目录与本技能包说明...
 echo.
 
-start "" "D:\UserFiles\Desktop\微信聊天提取工作流"
-start "" "D:\UserFiles\Desktop\智囊团"
-start "" "D:\UserFiles\Desktop\通用办公任务工作流_最终融合版"
-start "" "D:\UserFiles\Desktop\人物概率预测成品"
+start "" "<桌面目录>\微信聊天提取工作流"
+start "" "<桌面目录>\智囊团"
+start "" "<桌面目录>\通用办公任务工作流_最终融合版"
+start "" "<成品根目录>"
 start "" notepad "%~dp0README.md"
 
 echo  已打开：
